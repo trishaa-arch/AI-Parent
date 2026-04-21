@@ -1,0 +1,16 @@
+# ML models
+*.bin
+*.pt
+*.pth
+*.h5
+*.safetensors
+*.ckpt
+
+ML SERVICE/emotion_detection_model/*
+ML SERVICE/harm_detection_model/*
+
+# node
+node_modules/
+
+# env
+.env
